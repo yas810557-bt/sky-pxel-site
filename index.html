@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="الموقع الرسمي لسيرفر SKY PXEL Minecraft Java">
+  <title>SKY PXEL | Minecraft Server</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header>
+    <div class="wrap"><nav>
+      <a class="brand" href="#">SKY <span>PXEL</span></a>
+      <div class="links"><a href="#features">المميزات</a><a href="#rules">القوانين</a><a href="#staff">التقديم للإدارة</a><a href="#join">طريقة الدخول</a></div>
+      <a class="btn" href="#join">العب الآن</a>
+    </nav></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="tag">✦ MINECRAFT MULTIPLAYER ✦</span>
+        <h1>SKY <span>PXEL</span></h1>
+        <p>مكانك للمغامرة والتحدي وبناء عالمك. انضم إلى مجتمع SKY PXEL وابدأ رحلتك!</p>
+        <div class="actions"><a class="btn" href="#join">انضم للسيرفر</a><a class="btn secondary" href="#features">اكتشف المميزات</a></div>
+        <div class="glowline"></div>
+        <div class="serverbox"><div><small>MINECRAFT JAVA SERVER IP</small><strong id="ip">SKYPIXEL1.aternos.me</strong></div><button class="copy" id="copy-ip" type="button">نسخ العنوان</button></div>
+        <p class="notice" id="copy-result" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="features"><div class="wrap">
+      <h2 class="section-title">مميزات السيرفر</h2><p class="sub">كل شيء تحتاجه حتى تستمتع بتجربة لعب مميزة.</p>
+      <div class="grid">
+        <article class="card"><div class="ico">⚔️</div><h3>PVP &amp; Events</h3><p>تحديات وفعاليات ممتعة للاعبين.</p></article>
+        <article class="card"><div class="ico">🌍</div><h3>Survival World</h3><p>استكشف العالم واجمع الموارد وابنِ قاعدتك.</p></article>
+        <article class="card"><div class="ico">🏆</div><h3>Ranks &amp; Rewards</h3><p>تقدم في اللعب واحصل على مكافآت ورتب.</p></article>
+      </div>
+    </div></section>
+    <section id="rules"><div class="wrap">
+      <h2 class="section-title">قوانين السيرفر</h2><p class="sub">خلّ اللعب ممتع وعادل للجميع.</p>
+      <div class="info">
+        <article class="card"><h3>📜 القوانين الأساسية</h3><ul class="rules"><li>احترم جميع اللاعبين.</li><li>ممنوع الغش أو استغلال الثغرات.</li><li>ممنوع التخريب خارج المناطق المسموحة.</li><li>اتبع تعليمات طاقم الإدارة.</li></ul></article>
+        <article class="card"><h3>🤝 مجتمع SKY PXEL</h3><p>نرحب بالجميع. العب بروح رياضية، ساعد اللاعبين الجدد، وخلي المنافسة ممتعة وآمنة.</p></article>
+      </div>
+    </div></section>
+    <section id="staff"><div class="wrap">
+      <h2 class="section-title">انضم إلى طاقم الإدارة</h2><p class="sub">قدّم طلبك هنا، وستظهر بياناته في لوحة الإدارة الخاصة بعد تفعيل Supabase.</p>
+      <form class="card application" id="application-form">
+        <label>اسمك<input name="player_name" maxlength="60" required autocomplete="name"></label>
+        <label>عمرك<input name="age" type="number" min="13" max="99" required></label>
+        <label>اسمك في Minecraft<input name="minecraft_name" maxlength="32" required></label>
+        <label>اسمك في Discord<input name="discord_name" maxlength="80" required></label>
+        <label class="wide">خبرتك وسبب رغبتك بالإدارة<textarea name="experience" maxlength="1200" rows="5" required></textarea></label>
+        <button class="btn" type="submit" id="submit-application">إرسال الطلب</button>
+        <p class="form-message wide" id="application-message" role="status">يحتاج نموذج التقديم إلى إعداد Supabase. يمكنك التقديم مؤقتًا عبر Discord.</p>
+        <a class="btn discord-btn wide" href="https://discord.gg/eWFutVbur" target="_blank" rel="noopener noreferrer">التقديم عبر Discord</a>
+      </form>
+    </div></section>
+    <section id="join"><div class="wrap"><div class="join">
+      <h2 class="section-title">مستعد تدخل التحدي؟</h2><p class="sub">انسخ عنوان السيرفر من الأعلى، ثم أضفه داخل Minecraft.</p>
+      <div class="actions"><a class="btn" href="#top" id="copy-ip-bottom">نسخ IP السيرفر</a><a class="btn discord-btn" href="https://discord.gg/eWFutVbur" target="_blank" rel="noopener noreferrer">مجتمع Discord</a></div>
+      <p class="muted small">المنصة: Minecraft Java Edition</p>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap">© 2026 SKY PXEL. جميع الحقوق محفوظة. <a href="admin.html">دخول الإدارة</a></div></footer>
+  <script src="assets/config.js"></script>
+  <script type="module" src="assets/site.js"></script>
+</body>
+</html>
